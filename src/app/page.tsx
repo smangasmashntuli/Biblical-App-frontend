@@ -228,10 +228,10 @@ export default function Home() {
               "Local guidance is unavailable. Please retry or open Read Bible."}
             {status === "sent" &&
               result?.kind === "verse" &&
-              result.passages.slice(0, 4).map((passage, index) => (
+              result.passages.slice(0, 3).map((passage, index) => (
                 <article className="guidance" key={passage.reference}>
                   <div className="count">
-                    PASSAGE {index + 1} OF {result.passages.length}
+                    PASSAGE {index + 1} OF {Math.min(3, result.passages.length)}
                   </div>
                   <section className="passage">
                     <h2>

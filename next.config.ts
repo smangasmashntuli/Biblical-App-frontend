@@ -7,10 +7,14 @@ const nextConfig: NextConfig = {
   },
   devIndicators: false,
   async rewrites() {
+    const port = Number(process.env.BIBLE_API_PORT ?? 3011);
+    if (!Number.isInteger(port) || port < 1 || port > 65535) {
+      throw new Error("Invalid local Bible API port");
+    }
     return [
       {
         source: "/api/messages",
-        destination: "http://127.0.0.1:3001/messages",
+        destination: `http://127.0.0.1:${port}/messages`,
       },
     ];
   },
@@ -25,5 +29,3 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
-
-

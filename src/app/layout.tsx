@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Selah | A moment to reflect",
+  title: "Biblical Chat | A companion for exploring Scripture",
   description: "A quiet space to put your concerns into words.",
 };
 

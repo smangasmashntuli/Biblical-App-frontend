@@ -34,7 +34,7 @@ export default function Support({ close }: { close: () => void }) {
       </a>
       <p>Outside South Africa, call your local emergency number.</p>
       <p className="notice">
-        Selah cannot contact emergency services for you. No one monitors your
+        Biblical Chat cannot contact emergency services for you. No one monitors your
         messages.
       </p>
     </dialog>

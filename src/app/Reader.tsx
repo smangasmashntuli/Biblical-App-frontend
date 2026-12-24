@@ -18,7 +18,7 @@ function citation(ref: string) {
   return index < 0 || last < first ? null : { index, first, last };
 }
 
-function Chapter({
+export function Chapter({
   code,
   number,
   first,
@@ -91,8 +91,7 @@ function Chapter({
       ) : content === "error" ? (
         <div role="alert">
           <p>
-            Unable to load this chapter. Your place is saved while the reader is
-            open.
+            Unable to load this chapter. Try again, or choose another chapter.
           </p>
           <button
             onClick={() => {

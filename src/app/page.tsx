@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import DailyVerse from "./DailyVerse";
 import Support from "./Support";
 import { needsSupport } from "./safety";
@@ -142,6 +143,7 @@ export default function Home() {
           <strong>Biblical Chat AI</strong>
           <p>A companion for exploring Scripture</p>
         </div>
+        <Link href="/bible">Read Bible</Link>
       </header>
       {help && <Support close={() => showHelp(false)} />}
       {reading !== null && (
@@ -333,7 +335,7 @@ export default function Home() {
             </button>
           </form>
           <div className="privacy">
-            <button onClick={() => openReader("")}>Read Bible</button>
+            <Link href="/bible">Read Bible</Link>
             <span>
               Messages go to the server for a reply. No chat history is saved.
             </span>

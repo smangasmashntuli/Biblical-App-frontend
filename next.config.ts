@@ -28,4 +28,8 @@ const nextConfig: NextConfig = {
   },
 };
 
+if (process.env.BIBLE_EXPORT === "1") {
+  delete nextConfig.rewrites;
+  nextConfig.output = "export";
+}
 export default nextConfig;
